@@ -236,3 +236,27 @@ progress::-moz-progress-bar{background:var(--violet);border-radius:14px}
 .rhythm{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;color:var(--sub);font-size:.8rem}
 .rhythm i{margin-top:5px;display:grid;place-items:center;min-height:30px;font:600 1rem system-ui;background:var(--soft);border-radius:10px}
 .rhythm [data-kind=hit] i{background:#108858;color:white}.rhythm [data-kind=miss] i{background:color-mix(in srgb,#ff922b 25%,var(--card));color:var(--ink)}.rhythm :is([data-kind=late],[data-kind=pending],[data-kind=pause]) i{background:var(--tint);color:var(--violet)}
+@keyframes glidePage{from{opacity:0;transform:translate3d(var(--slide,18px),0,0)}to{opacity:1;transform:none}}
+.slideIn{animation:glidePage .31s cubic-bezier(.2,.72,.24,1) both}
+.reversePage{--slide:-18px}
+.calendar,.statsBlock{touch-action:pan-y pinch-zoom}
+@keyframes liftDay{from{opacity:.3;transform:translateY(85%)}to{opacity:1;transform:none}}
+dialog.daySheet[open]{margin:auto auto 0;border-radius:26px 26px 0 0;animation:liftDay .34s cubic-bezier(.2,.78,.2,1)}
+.daySheet .dialogBody{padding-bottom:calc(var(--pad) + env(safe-area-inset-bottom))}
+.daySheet .sheetHead{padding-top:25px}
+.daySheet .sheetHead:before{content:'';position:absolute;top:8px;left:calc(50% - 19px);width:38px;height:4px;border-radius:8px;background:var(--line)}
+.statsBlock table{width:100%;border-collapse:collapse;font-size:.86rem;font-variant-numeric:tabular-nums;margin:12px 0;overflow-wrap:anywhere}
+.statsBlock :is(td,th){padding:10px 3px;text-align:right;border-bottom:1px solid var(--line)}
+.statsBlock :is(td,th):first-child{text-align:left;width:48%}
+.statsBlock :is(td,th):nth-child(2){font-weight:650;color:var(--violet)}
+.statsBlock .subcard p{margin-top:5px}
+.regularity{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px}
+.regularity button{display:grid;text-align:center;gap:4px;font-size:.76rem}
+.regularity button>span{display:flex;align-items:end;height:76px;background:var(--soft);border-radius:6px;overflow:hidden}
+.regularity i{background:var(--violet);width:100%;border-radius:6px}
+.regularity small{font-size:.64rem;letter-spacing:-.4px}
+.replay{margin:12px 0;font-size:.85rem}
+.miniDays [data-sport]{transition:background-color .22s}
+.navstep button:disabled{opacity:.35}
+@keyframes fillDay{from{opacity:.4;transform:scale(.75)}to{opacity:1;transform:none}}
+.grid7 button:is(.lift,.run) span{animation:fillDay .32s ease-out}
