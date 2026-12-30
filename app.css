@@ -212,3 +212,23 @@ progress::-moz-progress-bar{background:var(--violet);border-radius:14px}
 .confirmReps{padding:0 0 10px;color:var(--ink);font-size:.92rem}
 @media(max-width:415px){.emExercise{padding:0 12px}.minutePanel .text{font-size:.84rem}.minutePanel .line small{max-width:46%}.minutePanel .text svg{width:15px}.minutes{gap:7px}.emTotal{gap:6px}.exerciseTitle{gap:8px}.exerciseTitle small{font-size:.82rem}}
 @media(max-width:355px){.minutes{gap:4px}.minutePanel .text{font-size:.79rem;gap:3px}.minutePanel .text svg{width:13px}.emOverview{padding:12px}.lengthPicker button{padding-inline:7px}.timeCell input{font-size:1rem}.distribution{padding:10px}.numbers small{font-size:.755rem}.emActions{flex-wrap:wrap}}
+.yearBook{container-type:inline-size}
+.yearKey{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 12px;color:var(--sub);font-size:.77rem;margin:10px 0 17px}
+.yearKey i{display:inline-block;width:10px;height:10px;border-radius:3px;vertical-align:middle;margin-right:4px}
+.yearBook [data-sport]{background:color-mix(in srgb,var(--sub) 17%,var(--card))}
+.yearBook [data-sport="1"]{background:#108858;color:white}
+.yearBook [data-sport="2"]{background:#2676d6;color:white}
+.yearBook [data-sport="3"]{background:linear-gradient(121deg,#108858 50%,#2676d6 50%);color:white}
+.yearTiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px 4cqw}
+.yearTiles.dates{grid-template-columns:repeat(2,minmax(0,1fr))}
+.yearTile{display:flex;flex-direction:column;gap:6px;min-width:0;padding:0;text-align:left;border-radius:8px;color:var(--ink);background:transparent}
+.yearTile b{font-size:.84rem;font-weight:600}
+.miniDays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;width:100%;text-align:center;font-size:clamp(10px,3.4cqw,13px);font-variant-numeric:tabular-nums}
+.miniDays small{font-size:10px;color:var(--sub)}
+.miniDays>span{display:grid;place-items:center;aspect-ratio:1;border-radius:22%}
+.miniDays .future{opacity:.42}
+.miniDays .now{outline:2px solid var(--violet);outline-offset:1px}
+.dates .miniDays>span{min-height:17px}
+@container(min-width:550px){.yearTiles,.yearTiles.dates{grid-template-columns:repeat(3,1fr)}}
+@container(max-width:265px){.yearTiles{column-gap:8px}.miniDays{gap:1px}.yearTile b{font-size:.74rem}}
+.history .yearPicker .choices button{font-size:.85rem;padding-inline:5px}
