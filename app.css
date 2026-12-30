@@ -232,3 +232,7 @@ progress::-moz-progress-bar{background:var(--violet);border-radius:14px}
 @container(min-width:550px){.yearTiles,.yearTiles.dates{grid-template-columns:repeat(3,1fr)}}
 @container(max-width:265px){.yearTiles{column-gap:8px}.miniDays{gap:1px}.yearTile b{font-size:.74rem}}
 .history .yearPicker .choices button{font-size:.85rem;padding-inline:5px}
+.routine{gap:12px}.routine .line{flex-wrap:wrap;gap:6px}.routine .line strong{font-size:1.75rem}.routine .line .row{font-size:.87rem}.routine .choices button{font-size:.86rem;padding-inline:5px}.routine .icon:disabled{opacity:.3}.routine .statDetails p{margin:10px 0}.reasonRow{width:100%;padding:12px 0;text-align:left;border-bottom:1px solid var(--line)}
+.rhythm{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;color:var(--sub);font-size:.8rem}
+.rhythm i{margin-top:5px;display:grid;place-items:center;min-height:30px;font:600 1rem system-ui;background:var(--soft);border-radius:10px}
+.rhythm [data-kind=hit] i{background:#108858;color:white}.rhythm [data-kind=miss] i{background:color-mix(in srgb,#ff922b 25%,var(--card));color:var(--ink)}.rhythm :is([data-kind=late],[data-kind=pending],[data-kind=pause]) i{background:var(--tint);color:var(--violet)}
