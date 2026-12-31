@@ -1,4 +1,4 @@
-const version="tw-github-10f167d9505b3800c898", assets=["app.js","app.css","apple.png","icon-192.png","icon.png","street.svg","manifest.webmanifest","index.html"]
+const version="tw-github-60f764904d6b63c39460", assets=["app.js","app.css","apple.png","icon-192.png","icon.png","street.svg","manifest.webmanifest","index.html"]
 const scope=self.registration.scope
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(version)
