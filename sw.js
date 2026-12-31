@@ -1,4 +1,4 @@
-const version="tw-github-46f91e0770f54673668b", assets=["app.js","app.css","apple.png","icon-192.png","icon.png","street.svg","manifest.webmanifest","index.html"]
+const version="tw-github-10f167d9505b3800c898", assets=["app.js","app.css","apple.png","icon-192.png","icon.png","street.svg","manifest.webmanifest","index.html"]
 const scope=self.registration.scope
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(version)
@@ -14,4 +14,7 @@ self.addEventListener('fetch',event=>{
  if(req.method!=='GET'||!req.url.startsWith(scope))return
  const name=req.url.slice(scope.length).split('?')[0]||'index.html'
  if(assets.includes(name))event.respondWith(caches.open(version).then(async c=>await c.match(scope+name)||fetch(req)))
+})
+self.addEventListener('message',event=>{
+ if(event.data==='fit:version')event.source?.postMessage({type:'fit:version',release:version.slice(-20)})
 })
